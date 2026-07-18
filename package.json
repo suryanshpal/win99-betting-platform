@@ -1,0 +1,11 @@
+{
+  "name": "win99-betting-platform",
+  "version": "1.0.0",
+  "description": "Win99 Betting Platform",
+  "scripts": {
+    "build": "mkdir -p dist && cp betting-platform.html.html dist/index.html && cp betting-platform.html.html dist/betting-platform.html.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
